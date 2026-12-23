@@ -4,9 +4,9 @@ import "swiper/css";
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { heroSlides } from "../../data/heroSlides";
-import PauseButton from "../common/PauseButton";
 import HeroArrowButton from "./HeroArrowButton";
 import HeroSlide from "./HeroSlide";
+import PauseButton from "../common/PauseButton";
 
 function Hero() {
   const [swiper, setSwiper] = useState<SwiperInstance | null>(null);
@@ -30,7 +30,7 @@ function Hero() {
         centeredSlides={true}
         spaceBetween={16}
         loop={true}
-        autoplay={{ delay: 3000, disableOnInteraction: true }}
+        autoplay={{ delay: 3000, disableOnInteraction: false }}
         navigation={{ prevEl: ".hero-prev", nextEl: ".hero-next" }}
         pagination={{
           el: ".hero-pagination",
