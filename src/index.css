@@ -19,6 +19,11 @@
   --color-footer-line: #e4e4e4; /* 푸터 구분선·테두리 */
   --color-footer-link: #333333; /* 푸터 바로가기·약관 */
   --color-footer-emphasis: #2061dd; /* 개인정보처리방침 */
+  --color-detail-text: #333333; /* 여행기사 상세 글자 · 등록 버튼 바탕 (8장 1절) */
+  --color-detail-text-muted: #666666; /* 상세 날짜·숫자·신고 */
+  --color-detail-text-subtle: #767676; /* 댓글 날짜 · 사진 버튼 테두리 */
+  --color-detail-line: #e5e5e5; /* 상세 구분선·댓글 입력칸 테두리 */
+  --color-detail-divider: #cccccc; /* 글자 사이 짧은 세로 선 */
 
   /* 글꼴 — 모든 글자의 기본 글꼴이 돼요 */
   --font-sans:
@@ -28,6 +33,12 @@
 
   /* 자간 — tracking-이름 */
   --tracking-base: -0.02em; /* 모든 글자 */
+  --tracking-menu: -0.01em; /* 헤더 메뉴 · 언어 선택 */
+  --tracking-detail: -0.03em; /* 여행기사 상세 글자 (8장 1절) */
+
+  /* 줄 간격 — leading-이름 */
+  --leading-heading: 1.2; /* 배너 제목 · 빠른 메뉴 이름 */
+  --leading-compact: 1.4; /* 이름표 · 푸터 버튼 */
 
   /* 글자 크기 — text-이름 하나로 크기·줄 간격·자간(·굵기)이 함께 들어가요 */
   --text-display-lg: 40px; /* 히어로 제목 */

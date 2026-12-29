@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import NavItem from "./NavItem";
 import IconButton from "./IconButton";
 import LanguageSelect from "./LanguageSelect";
@@ -11,13 +12,13 @@ function Header() {
       <div className="mx-auto flex h-full max-w-content items-center justify-between">
         {/* 로고 */}
         <h1>
-          <a href="/" className="flex items-center justify-center w-52.5">
+          <Link to="/" className="flex items-center justify-center w-52.5">
             <img
               src="/assets/images/logo_big.png"
               alt="대한민국 구석구석"
               className="shrink-0 w-full"
             />
-          </a>
+          </Link>
         </h1>
 
         {/* 메뉴: NavItem 5개 */}
@@ -40,7 +41,7 @@ function Header() {
             className="flex items-center justify-center rounded-full bg-primary cursor-pointer size-9"
           >
             <img
-              src="/public/assets/icons/guide_search24.svg"
+              src="/assets/icons/guide_search24.svg"
               alt="검색 버튼 아이콘"
               className="size-4.5 brightness-0 invert"
             />

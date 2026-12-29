@@ -2,6 +2,7 @@ import type { AiCardProps } from "../components/ai-digest/AiCard";
 
 export const aiCards: AiCardProps[] = [
   {
+    id: "a1",
     kind: "review",
     title: "가을날 가평의 매력을 만끽하러 다녀온 여행",
     summary:
@@ -9,6 +10,7 @@ export const aiCards: AiCardProps[] = [
     image: "/assets/images/ai_thumb_1.jpg",
   },
   {
+    id: "a2",
     kind: "article",
     title:
       "천년 폐사지의 여백부터 거장의 예술혼까지, 서산 보원사지·고풍저수지·안견기념관",
@@ -17,6 +19,7 @@ export const aiCards: AiCardProps[] = [
     image: "/assets/images/ai_thumb_6.jpg",
   },
   {
+    id: "a3",
     kind: "review",
     title: "여기소제",
     summary:
@@ -24,6 +27,7 @@ export const aiCards: AiCardProps[] = [
     image: "/assets/images/ai_thumb_3.jpg",
   },
   {
+    id: "a4",
     kind: "article",
     title: "흥미로운 기술과 아름다운 물길이 어우러지는 여주 나들이",
     summary:
@@ -31,6 +35,7 @@ export const aiCards: AiCardProps[] = [
     image: "/assets/images/ai_thumb_7.jpg",
   },
   {
+    id: "a5",
     kind: "review",
     title:
       "[토박이연구소] 수능·공시·취업 합격 기도 명당 6곳 :: 칠장사, 팔공산 갓바위, 문경새재, 연주대 응진전, 보리암, 조계사",

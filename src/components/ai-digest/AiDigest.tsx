@@ -59,6 +59,7 @@ function AiDigest() {
         {loopCards.map((card, index) => (
           <SwiperSlide key={index} className="h-94! w-102.5!">
             <AiCard
+              id={card.id}
               kind={card.kind}
               title={card.title}
               summary={card.summary}
