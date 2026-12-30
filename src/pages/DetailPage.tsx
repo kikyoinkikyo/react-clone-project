@@ -1,6 +1,9 @@
 import { useParams } from "react-router";
 import { articles } from "../data/articles";
 import NotFoundPage from "./NotFoundPage";
+import ArticleHeader from "../components/detail/ArticleHeader";
+import ArticleStats from "../components/detail/ArticleStats";
+import ArticleSection from "../components/detail/ArticleSection";
 
 function DetailPage() {
   const { id } = useParams();
@@ -10,9 +13,32 @@ function DetailPage() {
 
   return (
     <main className="pt-header">
-      <h2 className="mx-auto w-235 py-40 text-center text-headline-md">
-        {article.title}
-      </h2>
+      <article className="mx-auto w-235 pt-13 text-detail-text">
+        <ArticleHeader
+          title={article.title}
+          region={article.region}
+          date={article.date}
+        />
+        <div className="pt-10">
+          <ArticleStats
+            likeCount={article.likeCount}
+            viewCount={article.viewCount}
+          />
+        </div>
+        <div className="pt-10 text-center text-detail-body">
+          {article.intro.map((line) => (
+            <p key={line}>{line}</p>
+          ))}
+        </div>
+        {article.sections.map((section) => (
+          <ArticleSection
+            key={section.title}
+            title={section.title}
+            image={section.image}
+            text={section.text}
+          />
+        ))}
+      </article>
     </main>
   );
 }

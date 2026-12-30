@@ -55,12 +55,18 @@
   --text-body-md: 16px; /* 본문 */
   --text-body-md--line-height: 1.5;
   --text-body-md--letter-spacing: var(--tracking-base);
+  --text-label: 15px; /* 언어 선택 · 페이지 숫자 */
+  --text-label--line-height: 1.4;
+  --text-label--letter-spacing: var(--tracking-menu);
   --text-body-sm: 14px; /* 작은 버튼 · 날짜 */
   --text-body-sm--line-height: 1.5;
   --text-body-sm--letter-spacing: var(--tracking-base);
   --text-footer: 17px; /* 푸터 글자 (7장 4절) */
   --text-footer--line-height: 1;
   --text-footer--letter-spacing: 0em;
+  --text-detail-body: 18px;
+  --text-detail-body--line-height: 1.6;
+  --text-detail-body--letter-spacing: 0em;
 
   /* 모서리 — rounded-이름 */
   --radius-sm: 2px; /* 작은 버튼 */
